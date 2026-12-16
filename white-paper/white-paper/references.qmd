@@ -1,0 +1,46 @@
+# References {.unnumbered}
+
+<!--
+WHAT GOES HERE (Abstract and references row, 20 points, shared with index.qmd)
+
+Paste your reference list here, one entry per paragraph, in alphabetical order.
+- At least twelve sources, at least eight of them peer-reviewed articles reporting original
+  research. Textbooks, industry reports, and trade coverage count toward the twelve only.
+- One citation style, the one you named on the first page, used for every entry.
+- Every source you cite in the paper is in this list, and every entry here is cited.
+-->
+
+References
+
+Daniel, Adam. “The Backrooms: How a Teenager’s Creepy YouTube Series Became the Year’s Most Anticipated Horror.” The Conversation, 26 May 2026, theconversation.com/the-backrooms-how-a-teenagers-creepy-youtube-series-became-the-years-most-anticipated-horror-280718.
+
+Ekinci, Barış Tolga. “‘Youtuber movies’ from New Media to the cinema.” CINEJ Cinema Journal, vol. 8, no. 2, 3 Dec. 2020, pp. 94–118, https://doi.org/10.5195/cinej.2019.230.
+
+Esquivias, Alberto. “The Power of Organized Fandoms in the Age of  Web 2.0 – the Snyder Cut.” University of Oulu, 2023.
+
+Fishbein, Martin. “An investigation of the relationships between beliefs about an object and the                attitude toward that object.” Human Relations, vol. 16, no. 3, Aug. 1963, pp. 233–239, https://doi.org/10.1177/001872676301600302.
+
+Fuster, Jeremy. “How Markiplier and ‘iron Lung’ Turned the Box Office Upside down: ‘I Thought It Would Come out in 200 Theaters.’” TheWrap, 4 Feb. 2026, www.thewrap.com/creative-content/movies/markiplier-mark-fischbach-iron-lung-interview/.
+
+Gillis, Laura. “How YouTube Helped Indie Filmmakers Make Horror Hits ‘backrooms’ & ‘Obsession.’” Film Independent, 29 May 2026, www.filmindependent.org/blog/how-youtube-helped-indie-filmmakers-make-horror-hits-backrooms-obsession/.
+
+Hess, Kristy, and Lisa Waller. “Blockbusters for the YouTube generation : A new product of convergence culture.” Refractory : A Journal of Entertainment Media, vol. 19, no. 1, pp. 1–12.
+
+Koligiannis  , Petros Pavlos. “An Industry in Transition: Independent Cinema and the Future of Film in the Digital Era.” Aristotle University of Thessaloniki , 2022.
+
+Lepistö, Emmi-Julia, and Miina Vähäjylkkä. “YouTubers’ Impact on Viewers’ Buying  Behavior.” JAMK University of Applied Sciences, 2017.
+
+Letterboxd. (2011). LETTERBOXD • your life in film. Letterboxd.Com. https://letterboxd.com/
+
+Metacritic. (n.d.). Metacritic - movie reviews, TV reviews, game reviews, and music reviews. Metacritic.Com; Metacritic. Retrieved October 30, 2026, from https://www.metacritic.com/
+
+Mohammad, Tasin, and Najeefa Nikhat Choudhury. “Prediction of movie box office success using YouTube trailer comments and Wikipedia data.” 2024 2nd International Conference on Information and Communication Technology (ICICT), 21 Oct. 2024, pp. 155–159, https://doi.org/10.1109/icict64387.2024.10839652.
+
+PALMGREEN, PHILIP, and J. D. RAYBURN. “Gratifications sought and media exposure an expectancy value model.” Communication Research, vol. 9, no. 4, Oct. 1982, pp. 561–580, https://doi.org/10.1177/009365082009004004.
+
+ScreenProfits.com. (2026). Weekend box office - october 16-18, 2026 domestic box office. ScreenProfits. https://screenprofits.com/
+
+Sudario, Erielle. “Markiplier Directorial Debut Film Iron Lung Hits 2,500 Theaters without a Distributor.” Winter Is Coming, Winter is Coming, 17 Jan. 2026, winteriscoming.net/markiplier-directorial-debut-film-iron-lung-hits-2500-theaters-without-distributor.
+
+Wikipedia. (2001, January 15). Wikipedia. Wikimedia Foundation. Wikipedia.Org. https://www.wikipedia.org/
+

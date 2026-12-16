@@ -1,0 +1,12 @@
+# Reflection {.unnumbered}
+
+<!--
+WHAT GOES HERE (Reflection row, 15 points)
+
+One paragraph, outside IMRaD, that names all four:
+- what proved harder than you expected,
+- where a coding rule was unclear once you used it,
+- what your data could not answer,
+- what a second attempt would change.
+It is graded on candor and precision, not on whether the study went well.
+-->

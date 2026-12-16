@@ -1,0 +1,133 @@
+# Methods
+
+<!--
+WHAT GOES HERE (Methods row, 60 points, the largest row)
+
+Another researcher should be able to repeat your study from this section alone.
+Write it as what you DID, not what you planned. Paste and revise from your Codebook and
+Qualitative Memo and your Sampling Plan and Pilot.
+
+Each heading below is one piece the rubric looks for. Keep every heading.
+-->
+
+## Unit of Analysis
+
+<!-- Write or paste here: what one case is in your study (one post, one episode, one ad). -->
+
+The unit of analysis is the 64 total movie reviews, 4 reviews for each movie, as this is what is being coded. Though the looked-up variables as in the profit, Metascore, User score, and whether or not it was directed by a YouTuber are recorded only once for each film, 16 times total.
+
+For Variable 5, one coded item is a Letterboxd review; it does not include any likes or replies to the review or the rating that the reviewer gave to the movie. It looks at the language of the review to determine whether the viewer knew of the director's past beforehand and therefore may have influenced the choice to watch the movie.
+
+Variables 1 through 4 are looked up. Variable 1, Director Background, looks at the director's bio page on Wikipedia and determines if they had a background in YouTube content creation before directing their first feature. Variable 2 looks at the movie profits in the American dollar amount, stated as a negative for loss, to see how well the movie performed monetarily. Variables 3 and 4 use Metacritic scores, the Metascore and Userscore respectively, to determine the quality of the movie perceived by critics versus regular viewers.
+
+
+## Data Source
+
+<!--
+Write or paste here: where the material came from, the date range it covers, what you
+left out, and why you left it out.
+-->
+The data source for Variable 5 comes from the first four Letterboxd reviews when sorted by all-time review popularity as of November 12, 2026. Variable 1 comes from the director's Wikipedia bio page, Variable 2 comes from ScreenProfits.com, and Variables 3 and 4 come from Metacritic.com. The date range for all variables is from the release of the movie to 11/11/26. Any reviews that were not in English were translated before coding.Any movies that did not have a Wikipedia page, Metacritic page, or ScreenProfits.com page were still kept in the study, but coded as n/a for the variables that could not be found. Only look at profit calculations from screenprofits.com, Only critic scores and general fan scores from Metacritic (called metascores and userscores),Only the reviews from Letterboxd; the first four original posts, not including any replies; any account, including professional or amateur critics who may post their reviews on Letterboxd.
+
+## Sample
+
+<!--
+Write or paste here: the sampling plan as you carried it out. How many cases, drawn how,
+and from what larger group.
+-->
+
+Sampling frame<****
+
+I first found movies within the timeframe of 2018-2026 made by YouTubers who were directing for the first time. I then paired them by year and genre by looking at Wikipedia information to find directorial debut movies with the closest genre and year as the YouTuber movie. I ended up with eight pairs of movies, eight YouTuber movies, and eight non-YouTuber directorial debut movies for a total of 16. I then took the first four Letterboxd reviews for each and marked them from 0 to 2 depending on if they were relevant comments to the movie and if they mentioned the director. The films were found by using a Wikipedia list of directorial debuts sorted by year and looking specifically for ones directed by YouTubers by finding which directors were mentioned as having a YouTube career in their Wikipedia bios. The frame does not include every YouTuber directorial debut film within the timeframe.
+
+Method<****
+
+For the sample, I took every third movie in my dataset and coded the first two reviews for each
+of those movies on two separate days to compare. This was a total of 12 pieces of data, coded
+twice with coding sessions separated by a weekend. I chose every third movie in the dataset
+because the movies were in pairs and I wanted to make sure to get true variety by getting some
+YouTuber movies and some non-YouTuber directed movies rather than doing every other movie
+which would end up being all of one type in the set.
+The method used for the pilot is systematic sampling, by choosing to include every third film
+from the list. For the full study, the method is purposive sampling, with each You-Tuber directed
+film being specifically picked because it fits the question, and then using the pairing rule to
+connect each of those films to a similar one by a non-YouTuber debut director. This pairing
+makes sure to connect the films to films that meet the requirements with the closest possible
+matching genre and year to make sure that the most important difference between the compared
+films are if the directors were YouTubers or not. The full study codes the four most popular
+reviews of the 16 films, leading to a total of 64 reviews in the full study, with the reviews being
+frozen as the most popular as of 11/11/26.
+
+Size, with Arithmetic<****
+
+I will code with sixteen movies total, multiplied by four for each of the movie's top four reviews for a total of 64 reviews to code. It took about two hours to build the codebook and run the pilot, and it took about a minute to code each, with some taking longer due to long reviews versus short reviews. This means that each pass was around 12 to 15 minutes to code. So it took about 2 and a half hours to complete. With the vast majority spent building and perfecting the codebook. With around a minute per review, the projection is that the full study will take 64 minutes, around an hour, to code. This time added to the two and a half hours to complete the codebook and pilot, comes out to three and a half hours, which is between the two-to-four-hour budget. This fits into the media reviews part of the sizing chart, with a typical length being 50 to 150 words, though some of the reviews are much shorter than that. So, it makes sense that though the projected number of seconds is 110, 60 seconds would be a closer average due to the wide range of review lengths.
+
+Date Range and Filters<****
+
+All movies on the list are from 2018 to 2026.
+
+Step:
+From movies between these two years
+
+Comments Left:
+64
+
+Removed:
+0
+
+
+Items Coded:
+
+I coded the first two Letterboxd comments for every third movie in the dataset, meaning 12 comments were coded in total for the pilot. The Codebook was frozen on 10/29, the day before I started the first pass of coding. Director-pilot-codes.csv has the 'C' column for the original comment, 'Cvalue_P1' for the value on the first pass, and 'Cvalue_P2' for the second pass. As well as the 'Movie name' column, 'Year' column, 'Genre' column, 'Director' Column, and 'YouTuber (YT)' column. Column information will stay the same but column names might change before the final pass.
+
+
+
+
+## The Codebook
+
+<!--
+Write or paste here: how you built the codebook, and each variable in a sentence or two.
+The full codebook goes in appendix-codebook.qmd, so here you can point to it:
+"The full codebook is in Appendix A."
+-->
+The codebook was built by finding a pair for each of the YouTuber directed films, and then looking at the first four reviews for each of those films, which is Variable 5. Variable 1 looks at if the director was a YouTuber, variable 2 looks at the film's profit, variable 3 looks at the professional views of the film, and variable 4 looks at the general public's views. The full codebook is in Appendix A.
+
+## Cases That Did Not Fit
+
+<!-- Write or paste here: what you did with the cases that did not sort themselves. -->
+Any section that did not fit into the coding scheme was marked as n/a, and any reviews that were not in English were translated before coding. Any movies that did not have a Wikipedia page, Metacritic page, or ScreenProfits.com page were still kept in the study, but coded as n/a for the variables that could not be found.
+
+## Preparing the Data
+
+<!--
+Write or paste here: the wrangling steps in plain words (what you combined, cleaned,
+renamed, or dropped). The code stays in your worksheets; this is the account of it.
+-->
+I coded the first two Letterboxd comments for every third movie in the dataset, meaning 12
+comments were coded in total for the pilot. The Codebook was frozen on 10/29, the day before I
+started the first pass of coding. Director-pilot-codes.csv has the 'C' column for the original
+comment, 'Cvalue_P1' for the value on the first pass, and 'Cvalue_P2' for the second pass. As
+well as the 'Movie name' column, 'Year' column, 'Genre' column, 'Director' Column, and
+'YouTuber (YT)' column.
+
+## Reliability
+
+<!--
+Write or paste here, from your pilot re-code (there is no second re-code):
+- your stability figure (the agreement number),
+- how it was produced (how many cases, how far apart the two passes were),
+- and one sentence naming the single-coder limitation as such: one person coded everything.
+-->
+
+I coded the 12 reviews on Friday, 10/30, and then coded them again with the first pass hidden on
+the next Monday, 11/2, where I had copied the pilot IDs into a new sheet, so my first codes were
+out of sight. Kappa is from v2v::reliability(), with the code below. When running Cohen's
+Kappa, 11 of the 12 passes matched, with an observed agreement of .92 and Cohen's Kappa of
+0.871. The singular disagreement was about what exactly counts as a comment referencing a movie in
+the sense of whether or not a joke counts as explaining their thoughts on a movie, and led to a revision int he codebook.
+
+I, Lily Thaler, am the only coder in this project. I am obliged to stay consistent as I revisit the code sheet and reference my codebook rules in the coming weeks to ensure that the decisions made are reliable.
+
+In terms of safeguards, the different category's rules were written before coding. The codebook will also be frozen after the full pass, and plenty of examples from the actual dataset have been provided.
+Though there is not a second coder on this project, if there was I would double-code the entire dataset, as there are only around 50 to code altogether. The fifth variable is the only one at risk of this, since it is the only variable with nuance rather than a looked-up number. I would meet with the second coder and go through the codebook rules, and show examples to train them on how to code the data. Disagreements would be settled by talking over both of our reasonings and then determining which one makes the most sense, then updating our codebook to be more clear on that topic.
+

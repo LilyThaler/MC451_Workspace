@@ -1,0 +1,46 @@
+# Introduction
+
+<!--
+WHAT GOES HERE (Introduction row, 30 points)
+
+Paste and revise from your Project Prospectus and your Topic Selection and Research Questions.
+
+- Your question, stated plainly in the first paragraph.
+- Why it is worth asking, with the studies that came before you cited.
+- Your theory, doing work: what it leads you to expect, and why.
+- Your research questions or hypotheses, each one numbered (RQ1, H1).
+- Promise only what your study can show.
+-->
+
+## The Question
+
+<!-- Write or paste here: the question and why it is worth asking. -->
+
+This study asks whether first-time directors who were YouTube famous first have more successful debut movies than debut directors without initial YouTube popularity. This study could contribute to finding a potential strategy for creators who want to succeed in the industry, especially as internet media continues to grow in popularity compared to traditional media.
+
+## What Earlier Studies Found
+
+<!-- Write or paste here: the studies your question builds on, each one cited. -->
+
+One study looking at indie film in relation to YouTube popularity considered how the comments on a film's trailer on YouTube may help predict the later success of the movie in the box office, with noting some potential successes in the outcome (Mohammad and Choudhury, p. 159). Though the study does not specifically consider movies made by Youtubers, it does show how online engagement can be connected to overall movie success. Especially in the realm of indie filmmaking, the advancement of digital technologies and popularization of YouTube has served as a place where indie artists can self-distribute their work cost-effectively (Koligiannis pp. 29-31). Other studies look at YouTube successes through the lens of convergence culture, considering the opportunity given to those whose videos go viral and how virality on the internet can attract the attention of Hollywood One references the story of Britain's Got Talent star Susan Boyle and the media storm that surrounded her viral video as being in tandem with that of Hollywood Blockbusters (Hess and Waller). While another looks at the relationship between new media and mainstream media by considering how the unique situation of YouTubers allows them to be "more functional compared to the traditional media concerning advertisement and marketing" (Ekinci, p. 115).
+
+In terms of the mainstream versus new media, YouTubers have been found to have a similarly strong influence on the buying behaviors of their audiences, where it was determined that they key to a YouTuber's influence on their audience is the trust that they build with the audience (Lepistö and Vähäjylkkä, p.49). However, influence also goes the other way, though, and the idea of fan power online has also been brought up as a potential connection to YouTuber success, as fandoms of all types from books, influencers, movie series, etc.' have proven to be powerful entities that can really make a change just by engaging with their fandom online. Even to the point of raising money for causes adjacent to events happening in the type of media (Esquivias, p19). Similarly, one of the films in this study's dataset, Iron Lung by YouTuber Mark Fischbach (Markiplier), is a prime example often used for how powerful fans can be. He posted a plea for fans to get the movie into local theaters and ended up screening his film in over 2500 theaters globally and without a distributor (Sudario). The film also made $17 million on opening weekend (Fuster). Another popular film meeting this category is Backrooms, of which the original concept came from an old Reddit post and creator Kane Parsons made a web-series in reaction to the concept, of which went viral and eventually led to him directing an A-24 film at only 20 years old (Daniel). A similar event happened with the films Obsession, created by YouTuber Curry Barker, and Talk to Me, featuring YouTubers the Philippou Brothers (Gillis).
+
+Even as there are studies on YouTube in relation to box office in general, and studies on the power of media influences on fans and vice versa, these sources still leave a gap in the idea of finding a connection between a broader scope of YouTubers-turned-directors and seeing if gaining popularity as a YouTube presence before going into film would work as a viable strategy for efficiently finding success in the film industry.
+
+
+## The Theory
+
+<!-- Write or paste here: your theory and what it leads you to expect. -->
+
+I’m going to be looking at this through the lens of the Expectancy Value Theory in media, developed by Martin Fishbein's 1963 belief-evaluation model and 1982 media gratifications extension. This idea theorizes that an individual's beliefs about a certain object cause them to have an 'attitude,' or rather feel a certain way about the object, eliciting a response (Fishbein). This theory is connected to the idea of uses and gratifications, and when it comes to audiences in media, audiences will have an attitude about different media channels based on what they already know they can expect from them, as in their attitude for similar types of media will likely also be similar (PALMGREEN and RAYBURN). I can use this theory to predict that if a YouTuber is successful on YouTube, viewers will expect them to also be successful in this new medium.
+
+## Research Questions and Hypotheses
+
+<!--
+Write or paste here: each research question or hypothesis on its own line, numbered,
+for example:
+RQ1: How often ...
+H1: Episodes that ... will ...
+-->
+H1: The success of a movie, as in the box office profits and public reaction, made by first-time directors who first gained popularity on YouTube will be higher than that of first-time directors who are not YouTubers.
