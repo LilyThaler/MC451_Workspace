@@ -1,0 +1,22 @@
+# Abstract {.unnumbered}
+
+This paper looks at the phenomenon of YouTube creators making their way into the mainstream by directing feature films, and questions whether or not debut-directors who were YouTubers first have a more successful debut film than debut-directors without a YouTube following. The study paired the directorial-debut films of YouTube creators with debut-films of non-YouTuber directors from the closest year and genre. Data about these films that was gathered included each film's profit, metascore (professional reviewer score on metacritic.com), userscore (general user reviews on metacritic.com), and the top 4 Letterboxd' reviews when sorted by most popular, coded by whether or not they mention the director, mention any thoughts on the movie, or do neither. It was found that though there are some patterns in the data that lean towards supporting the hypothesis, none are considered statistically significant, and more research is recommended. If future contributions can find a more significant pattern, this could become a known strategy for creators who want to direct.
+
+<!--
+WHAT GOES HERE (Abstract and references row, 20 points, shared with references.qmd)
+
+Write this part last, after the other sections are done.
+
+- 150 to 250 words, in one paragraph, under the Abstract heading above.
+- Four parts, one or two sentences each: your question, your method, your main finding,
+  and what the finding means.
+- Then, on its own line below the abstract, name your citation style in one sentence,
+  for example: References follow APA 7th edition.
+  The rubric asks for the style to be named on this first page.
+
+Also change two lines in _quarto.yml (the file at the top of this folder):
+title: "Your White Paper's Title"  and  author: "Your Name".
+
+These gray notes between the arrow marks never show in your paper. Delete them when you are
+done, or leave them: they cost nothing.
+-->

@@ -1,0 +1,14 @@
+# Reflection {.unnumbered}
+
+<!--
+WHAT GOES HERE (Reflection row, 15 points)
+
+One paragraph, outside IMRaD, that names all four:
+- what proved harder than you expected,
+- where a coding rule was unclear once you used it,
+- what your data could not answer,
+- what a second attempt would change.
+It is graded on candor and precision, not on whether the study went well.
+-->
+
+During the study, I struggled the most with the frusturation of using a coding software when that is something I'm not a big fan of or interested in doing. I was hoping that I would at least understand the essay part and the writing, but it was harder than I thought it would be to configure the codebook and comprehend all of the rules at the same time. It was difficult to write clear and all-encompassing rules when pepople can just write whatever they want in the forum that you're studying, even though I did still find patterns. My data, mainly because of how small the dataset had to be, was not able to concretely answer my research question about YouTuber-directed films. I definitely see patterns in the data that could maybe point to something if someone else tried to replicate the idea of the study. A second attempt would help see what may have been a coincidence or potentially assist in supporting the hypothesis.

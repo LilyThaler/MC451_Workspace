@@ -18,7 +18,7 @@ The unit of analysis is the 64 total movie reviews, 4 reviews for each movie, as
 
 For Variable 5, one coded item is a Letterboxd review; it does not include any likes or replies to the review or the rating that the reviewer gave to the movie. It looks at the language of the review to determine whether the viewer knew of the director's past beforehand and therefore may have influenced the choice to watch the movie.
 
-Variables 1 through 4 are looked up. Variable 1, Director Background, looks at the director's bio page on Wikipedia and determines if they had a background in YouTube content creation before directing their first feature. Variable 2 looks at the movie profits in the American dollar amount, stated as a negative for loss, to see how well the movie performed monetarily. Variables 3 and 4 use Metacritic scores, the Metascore and Userscore respectively, to determine the quality of the movie perceived by critics versus regular viewers.
+Variables 1 through 4 are looked up. Variable 1, Director Background, looks at the director's bio page on Wikipedia and determines if they had a background in YouTube content creation before directing their first feature. Variable 2 looks at the movie profits in the American dollar amount, stated as a negative for loss and named in millions, to see how well the movie performed monetarily. Variables 3 and 4 use Metacritic scores, the Metascore and Userscore respectively, to determine the quality of the movie perceived by critics versus regular viewers.
 
 
 ## Data Source
@@ -126,8 +126,6 @@ Kappa, 11 of the 12 passes matched, with an observed agreement of .92 and Cohen'
 0.871. The singular disagreement was about what exactly counts as a comment referencing a movie in
 the sense of whether or not a joke counts as explaining their thoughts on a movie, and led to a revision int he codebook.
 
-I, Lily Thaler, am the only coder in this project. I am obliged to stay consistent as I revisit the code sheet and reference my codebook rules in the coming weeks to ensure that the decisions made are reliable.
+I, Lily Thaler, am the only coder in this project. I ensured that the decisions made are reliable by putting a weekend between my two coding sessions and hiding my first pass while doing my second.
 
-In terms of safeguards, the different category's rules were written before coding. The codebook will also be frozen after the full pass, and plenty of examples from the actual dataset have been provided.
-Though there is not a second coder on this project, if there was I would double-code the entire dataset, as there are only around 50 to code altogether. The fifth variable is the only one at risk of this, since it is the only variable with nuance rather than a looked-up number. I would meet with the second coder and go through the codebook rules, and show examples to train them on how to code the data. Disagreements would be settled by talking over both of our reasonings and then determining which one makes the most sense, then updating our codebook to be more clear on that topic.
 

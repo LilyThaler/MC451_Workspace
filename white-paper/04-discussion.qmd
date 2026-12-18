@@ -1,0 +1,40 @@
+# Discussion
+
+<!--
+WHAT GOES HERE (Discussion row, 50 points)
+
+Now say what the results mean. The rubric looks for each heading below.
+-->
+
+## Answering the Question
+
+<!--
+Write here: the answer to the question your Introduction asked, in your first sentence.
+Then what your theory expected, and whether the result fits it.
+-->
+
+My theory expected that if a someone is well-known as a YouTube creator before their directorial debut, their movie will be more successful than new directors with no YouTube past. The results seem to fit this idea in a general sense because in the Letterboxd reviews, @tbl-comments, 15 reviews of non-youtuber movies didn't mention director or their thoughts on the film while 12 youtuber movie reviews didn't mention them. 13 non-youtuber movies and 10 youtuber movies mentioned thoughts on movie but not the director. And most importantly, 4 Non-YouTuber reviews mentioned the director, while 8 YouTuber reviews mentioned the director. The P-values for the userscores, metascores, and profits all show the YouTuber-movies to have slightly higher averages.
+
+## Significance and Size
+<!--
+Write here: whether the result was statistically significant, and, separately, how big the
+effect is in practice. Describe the effect size accurately: a small effect is small, even
+when p is below .05.
+-->
+
+Though the YouTuber-directed movies in the graphs do show a higher average of metascore, userscore, and profit, the p-values are not considered statistically significant. So though there may be a correlation, more studies need to be done to verify and it cannot be supported through this study.
+
+## Limits
+
+<!--
+Write here: the study's limits, stated honestly. Include:
+- the single-coder design: one person coded every case,
+- the second-coder counterfactual: what a second coder would have added, and which of your
+  findings is most at risk without one.
+-->
+
+I, Lily Thaler, am the only coder in this project. I am obliged to stay consistent and I have ensured that the decisions made are reliable. Two passes were made with a weekend between them to ensure
+
+In terms of safeguards, the different category's rules were written before coding. The codebook was frozen after the full pass, and plenty of examples from the actual dataset have been provided.
+
+Though there is not a second coder on this project, if there was I would double-code the entire dataset, as there are only around 50 to code altogether. The fifth variable is the only one at risk of this, since it is the only variable with nuance rather than a looked-up number. I would meet with the second coder and go through the codebook rules, and show examples to train them on how to code the data. Disagreements would be settled by talking over both of our reasonings and then determining which one makes the most sense, then updating our codebook to be more clear on that topic.

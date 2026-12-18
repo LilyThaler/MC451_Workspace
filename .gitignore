@@ -17,3 +17,6 @@ desktop.ini
 # Secrets. Never commit these.
 .Renviron
 .env
+
+/.quarto/
+**/*.quarto_ipynb
